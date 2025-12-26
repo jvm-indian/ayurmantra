@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AyurMantra - Ayurvedic Wellness</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Alice&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Alice', 'serif'],
+              serif: ['Cormorant Garamond', 'serif'],
+            },
+            colors: {
+              ojas: {
+                paper: '#f9f7f2', // Warm cream art paper
+                dark: '#2c3e2c', // Deep moss green text
+                olive: '#4a5d43', // Muted green
+                sage: '#8f9e8a', // Light vintage green
+                rose: '#c25e4e', // Vintage red/terracotta
+                gold: '#d4b483', // Antique gold
+                sand: '#e6e2d3', // Darker cream for borders
+              }
+            },
+            backgroundImage: {
+              'vintage-pattern': "url('https://www.transparenttextures.com/patterns/cream-paper.png')",
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #f9f7f2;
+        color: #2c3e2c;
+        font-family: 'Alice', serif;
+        background-image: url('/jvm.svg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+      }
+      h1, h2, h3, h4, h5, h6 {
+        font-family: 'Cormorant Garamond', serif;
+      }
+      /* Custom Scrollbar - Vintage Style */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f9f7f2; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #8f9e8a; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #4a5d43; 
+      }
+      .paper-card {
+        background-color: #ffffff;
+        border: 1px solid #e6e2d3;
+        box-shadow: 2px 2px 0px rgba(44, 62, 44, 0.05);
+      }
+      .hand-border {
+        border-radius: 2px;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "recharts": "https://esm.sh/recharts@^3.6.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "tailwind-merge": "https://esm.sh/tailwind-merge@^3.4.0",
+    "clsx": "https://esm.sh/clsx@^2.1.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

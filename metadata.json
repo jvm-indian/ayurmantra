@@ -1,0 +1,7 @@
+{
+  "name": "AyurMantra",
+  "description": "A premium Ayurvedic wellness platform featuring AI-driven lifestyle analysis and remedy management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
